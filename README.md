@@ -115,3 +115,7 @@ installer/                     MSI 打包清单与生成脚本
 - `docs/metering.md`：测量根因、EMI 方案、三家 GPU ABI、精度边界
 - `docs/optimization.md`：性能 / 体积 / 内存基线与优化路线
 - `docs/HANDOFF.md`：面向零记忆接手者的交接文档
+
+## 贡献者
+
+- [@axiuci](https://github.com/axiuci)
