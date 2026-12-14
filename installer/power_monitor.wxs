@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="实时功耗监控" Manufacturer="pcxx" Version="1.0.0.0"
+           UpgradeCode="8f1c2b54-6d3a-4e57-9c8b-1a2f3d4e5a60" Scope="perMachine" InstallerVersion="500"
+           Language="2052" Codepage="936">
+    <MajorUpgrade DowngradeErrorMessage="已安装更高版本，请先卸载。" />
+    <MediaTemplate EmbedCab="yes" />
+    <Icon Id="AppIcon" SourceFile="windows/runner/resources/app_icon.ico" />
+
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="INSTALLFOLDER" Name="power_monitor">
+        <Directory Id="D_data" Name="data">
+          <Directory Id="D_data_flutter_assets" Name="flutter_assets">
+            <Directory Id="D_data_flutter_assets_fonts" Name="fonts">
+            </Directory>
+            <Directory Id="D_data_flutter_assets_packages" Name="packages">
+              <Directory Id="D_data_flutter_assets_packages_cupertino_icons" Name="cupertino_icons">
+                <Directory Id="D_data_flutter_assets_packages_cupertino_icons_assets" Name="assets">
+                </Directory>
+              </Directory>
+              <Directory Id="D_data_flutter_assets_packages_material_ui" Name="material_ui">
+                <Directory Id="D_data_flutter_assets_packages_material_ui_shaders" Name="shaders">
+                </Directory>
+              </Directory>
+            </Directory>
+            <Directory Id="D_data_flutter_assets_shaders" Name="shaders">
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+
+    <ComponentGroup Id="AppFiles">
+      <Component Id="C000" Directory="D_data" Guid="{61497947-1699-56BA-8541-25914B905C6A}">
+        <File Id="F000" Source="build/windows/x64/runner/Release/data/app.so" KeyPath="yes" />
+      </Component>
+      <Component Id="C001" Directory="D_data_flutter_assets" Guid="{2561CAC0-6296-51AC-9574-5F70295C2D34}">
+        <File Id="F001" Source="build/windows/x64/runner/Release/data/flutter_assets/AssetManifest.bin" KeyPath="yes" />
+      </Component>
+      <Component Id="C002" Directory="D_data_flutter_assets" Guid="{4C34C5BC-D8E8-57C6-81CE-D0B7DD900F12}">
+        <File Id="F002" Source="build/windows/x64/runner/Release/data/flutter_assets/FontManifest.json" KeyPath="yes" />
+      </Component>
+      <Component Id="C003" Directory="D_data_flutter_assets" Guid="{44399DB3-62CD-5A5B-8889-5339C45408F2}">
+        <File Id="F003" Source="build/windows/x64/runner/Release/data/flutter_assets/NOTICES.Z" KeyPath="yes" />
+      </Component>
+      <Component Id="C004" Directory="D_data_flutter_assets" Guid="{F16D5151-ED38-537A-ADFD-C0E0365F8067}">
+        <File Id="F004" Source="build/windows/x64/runner/Release/data/flutter_assets/NativeAssetsManifest.json" KeyPath="yes" />
+      </Component>
+      <Component Id="C005" Directory="D_data_flutter_assets_fonts" Guid="{593A15C1-0A92-5CE5-B8E8-8714770FC902}">
+        <File Id="F005" Source="build/windows/x64/runner/Release/data/flutter_assets/fonts/MaterialIcons-Regular.otf" KeyPath="yes" />
+      </Component>
+      <Component Id="C006" Directory="D_data_flutter_assets_packages_cupertino_icons_assets" Guid="{1BF07405-F81D-583B-AADA-5A7C9238C88C}">
+        <File Id="F006" Source="build/windows/x64/runner/Release/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf" KeyPath="yes" />
+      </Component>
+      <Component Id="C007" Directory="D_data_flutter_assets_packages_material_ui_shaders" Guid="{7D9DB162-9D85-5756-84D1-E8CA7ED07835}">
+        <File Id="F007" Source="build/windows/x64/runner/Release/data/flutter_assets/packages/material_ui/shaders/ink_sparkle.frag" KeyPath="yes" />
+      </Component>
+      <Component Id="C008" Directory="D_data_flutter_assets_shaders" Guid="{ECE7EB73-9263-5BBE-BBE4-DBF2EDDCB9C7}">
+        <File Id="F008" Source="build/windows/x64/runner/Release/data/flutter_assets/shaders/ink_sparkle.frag" KeyPath="yes" />
+      </Component>
+      <Component Id="C009" Directory="D_data_flutter_assets_shaders" Guid="{8B7C658E-5B7E-5AFC-9E9D-DB4D53A1A337}">
+        <File Id="F009" Source="build/windows/x64/runner/Release/data/flutter_assets/shaders/stretch_effect.frag" KeyPath="yes" />
+      </Component>
+      <Component Id="C010" Directory="D_data" Guid="{C787C75E-2A7E-56F1-A225-D261DFEFDE41}">
+        <File Id="F010" Source="build/windows/x64/runner/Release/data/icudtl.dat" KeyPath="yes" />
+      </Component>
+      <Component Id="C011" Directory="INSTALLFOLDER" Guid="{AA1617DA-A4AB-538A-9DC5-4682F7DE5DB2}">
+        <File Id="F011" Source="build/windows/x64/runner/Release/flutter_windows.dll" KeyPath="yes" />
+      </Component>
+      <Component Id="C012" Directory="INSTALLFOLDER" Guid="{970A0F08-3498-525A-BE84-DB0081A5EF75}">
+        <File Id="F012" Source="build/windows/x64/runner/Release/native_assets.json" KeyPath="yes" />
+      </Component>
+      <Component Id="C013" Directory="INSTALLFOLDER" Guid="{31C1961E-F2D0-5FF1-A1C0-B68B465E9CA4}">
+        <File Id="F013" Source="build/windows/x64/runner/Release/power_monitor.exe" KeyPath="yes" />
+        <Shortcut Id="StartMenuShortcut" Directory="ProgramMenuFolder" Name="实时功耗监控"
+                  Icon="AppIcon" WorkingDirectory="INSTALLFOLDER" Advertise="no" />
+      </Component>
+    </ComponentGroup>
+
+    <Feature Id="Main" Title="实时功耗监控">
+      <ComponentGroupRef Id="AppFiles" />
+    </Feature>
+  </Package>
+</Wix>

@@ -1,0 +1,1 @@
+ C:\\Users\\MECHREVO\\WorkBuddy\\2026-12-14-12-43-42\\power_monitor\\.dart_tool\\flutter_build\\a2006286bf6b857f7501d2ce30b2d628\\native_assets.json: 

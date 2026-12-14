@@ -1,0 +1,1044 @@
+{
+  "constants": [
+    {
+      "type": "null"
+    },
+    {
+      "type": "bool",
+      "value": false
+    },
+    {
+      "type": "bool",
+      "value": true
+    },
+    {
+      "type": "int",
+      "value": 57402
+    },
+    {
+      "type": "int",
+      "value": 57487
+    },
+    {
+      "type": "int",
+      "value": 57490
+    },
+    {
+      "type": "int",
+      "value": 57495
+    },
+    {
+      "type": "int",
+      "value": 57496
+    },
+    {
+      "type": "int",
+      "value": 57499
+    },
+    {
+      "type": "int",
+      "value": 57501
+    },
+    {
+      "type": "int",
+      "value": 57502
+    },
+    {
+      "type": "int",
+      "value": 57504
+    },
+    {
+      "type": "int",
+      "value": 57553
+    },
+    {
+      "type": "int",
+      "value": 57582
+    },
+    {
+      "type": "int",
+      "value": 57634
+    },
+    {
+      "type": "int",
+      "value": 57657
+    },
+    {
+      "type": "int",
+      "value": 57686
+    },
+    {
+      "type": "int",
+      "value": 57689
+    },
+    {
+      "type": "int",
+      "value": 57694
+    },
+    {
+      "type": "int",
+      "value": 57695
+    },
+    {
+      "type": "int",
+      "value": 57699
+    },
+    {
+      "type": "int",
+      "value": 57706
+    },
+    {
+      "type": "int",
+      "value": 57782
+    },
+    {
+      "type": "int",
+      "value": 57788
+    },
+    {
+      "type": "int",
+      "value": 57882
+    },
+    {
+      "type": "int",
+      "value": 57912
+    },
+    {
+      "type": "int",
+      "value": 57918
+    },
+    {
+      "type": "int",
+      "value": 58089
+    },
+    {
+      "type": "int",
+      "value": 58173
+    },
+    {
+      "type": "int",
+      "value": 58258
+    },
+    {
+      "type": "int",
+      "value": 58331
+    },
+    {
+      "type": "int",
+      "value": 58372
+    },
+    {
+      "type": "int",
+      "value": 58592
+    },
+    {
+      "type": "int",
+      "value": 58594
+    },
+    {
+      "type": "int",
+      "value": 58644
+    },
+    {
+      "type": "int",
+      "value": 58704
+    },
+    {
+      "type": "int",
+      "value": 58751
+    },
+    {
+      "type": "int",
+      "value": 58783
+    },
+    {
+      "type": "int",
+      "value": 58848
+    },
+    {
+      "type": "int",
+      "value": 58889
+    },
+    {
+      "type": "int",
+      "value": 58908
+    },
+    {
+      "type": "int",
+      "value": 58978
+    },
+    {
+      "type": "int",
+      "value": 59011
+    },
+    {
+      "type": "int",
+      "value": 59050
+    },
+    {
+      "type": "int",
+      "value": 61056
+    },
+    {
+      "type": "int",
+      "value": 61224
+    },
+    {
+      "type": "int",
+      "value": 61349
+    },
+    {
+      "type": "int",
+      "value": 61453
+    },
+    {
+      "type": "int",
+      "value": 61654
+    },
+    {
+      "type": "int",
+      "value": 61764
+    },
+    {
+      "type": "int",
+      "value": 62318
+    },
+    {
+      "type": "int",
+      "value": 62403
+    },
+    {
+      "type": "int",
+      "value": 128842
+    },
+    {
+      "type": "string",
+      "value": "MaterialIcons"
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 3,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 4,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 5,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 2
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 6,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 7,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 8,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 2
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 9,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 2
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 10,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 2
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 11,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 12,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 13,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 14,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 15,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 16,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 17,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 18,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 2
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 19,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 2
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 20,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 21,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 22,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 23,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 24,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 25,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 26,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 27,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 28,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 29,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 30,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 31,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 32,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 33,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 34,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 35,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 36,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 37,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 2
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 38,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 39,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 40,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 41,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 42,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 43,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 44,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 45,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 46,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 47,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 48,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 49,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 50,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 51,
+        "fontFamily": 53,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    },
+    {
+      "definition_index": 0,
+      "type": "instance",
+      "value": {
+        "codePoint": 52,
+        "fontFamily": 0,
+        "fontFamilyFallback": 0,
+        "fontPackage": 0,
+        "matchTextDirection": 1
+      }
+    }
+  ],
+  "definitions": [
+    {
+      "path": [
+        {
+          "kind": "class",
+          "name": "IconData"
+        }
+      ],
+      "uri": "package:flutter/src/widgets/icon_data.dart"
+    }
+  ],
+  "loading_units": [
+    {
+      "name": "1"
+    }
+  ],
+  "uses": {
+    "instances": [
+      {
+        "definition_index": 0,
+        "uses": [
+          {
+            "constant_index": 54,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 55,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 56,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 57,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 58,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 59,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 60,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 61,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 62,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 63,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 64,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 65,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 66,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 67,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 68,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 69,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 70,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 71,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 72,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 73,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 74,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 75,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 76,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 77,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 78,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 79,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 80,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 81,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 82,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 83,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 84,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 85,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 86,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 87,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 88,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 89,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 90,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 91,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 92,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 93,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 94,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 95,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 96,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 97,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 98,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 99,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 100,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 101,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 102,
+            "loading_unit_index": 0,
+            "type": "constant"
+          },
+          {
+            "constant_index": 103,
+            "loading_unit_index": 0,
+            "type": "constant"
+          }
+        ]
+      }
+    ]
+  }
+}
